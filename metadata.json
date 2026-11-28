@@ -1,0 +1,6 @@
+{
+  "name": "Nolan Vance — Photography & Cinema",
+  "description": "Minimalist black-themed photography portfolio and Google Drive video showcase with fast-loading mobile touch gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
